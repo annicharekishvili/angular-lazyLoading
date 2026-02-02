@@ -1,0 +1,19 @@
+.catalog {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+
+  .item {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 300px;
+
+    img {
+      width: 100%;
+    }
+  }
+}
+
+button {
+  padding: 15px;
+}

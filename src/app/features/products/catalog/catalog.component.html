@@ -1,0 +1,10 @@
+<!-- <h1>{{ counter | async }}</h1> -->
+<div class="catalog">
+  <ng-container *ngIf="products$ | async as products">
+    <div class="item" *ngFor="let product of products" style="cursor: pointer">
+      <button [routerLink]="[product.id]">View</button>
+      <img [src]="'https://picsum.photos/200/200?random=' + product.id" />
+      <h2>{{ product.name }}</h2>
+    </div>
+  </ng-container>
+</div>

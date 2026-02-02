@@ -1,0 +1,33 @@
+.register {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 200px;
+}
+
+input {
+  padding: 10px;
+  border: 1px solid #c5c5c5;
+  border-radius: 5px;
+}
+
+.login {
+  border: 1px solid #c5c5c5;
+  border-radius: 10px;
+  padding: 20px;
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+button {
+  padding: 10px;
+  background-color: green;
+  border: 1px solid green;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}

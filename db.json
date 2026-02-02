@@ -1,0 +1,44 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Product A",
+      "price": 100
+    },
+    {
+      "id": 2,
+      "name": "Product B",
+      "price": 200
+    },
+    {
+      "id": 3,
+      "name": "Product C",
+      "price": 300
+    },
+    {
+      "id": 4,
+      "name": "Product D",
+      "price": 300
+    },
+    {
+      "id": 5,
+      "name": "Product E",
+      "price": 300
+    }
+  ],
+  "comments": [],
+  "users": [
+    {
+      "username": "user1",
+      "password": "123",
+      "token": "bdhfbdhfbhdbhdfbsdsd",
+      "isAdmin": false
+    },
+    {
+      "username": "admin",
+      "password": "123",
+      "token": "bdhfbdhfbhdbhdfbsdsd",
+      "isAdmin": true
+    }
+  ]
+}

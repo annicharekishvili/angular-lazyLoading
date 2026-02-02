@@ -1,0 +1,9 @@
+<div *ngFor="let comment of comments">
+  <ul>
+    <li>{{ comment.comment }}</li>
+    <button (click)="deleteComment(comment.id)">delete</button>
+  </ul>
+</div>
+
+<input type="text" [formControl]="addComment" placeholder="add comment" />
+<button (click)="createComment()">Add</button>

@@ -1,0 +1,27 @@
+header {
+  width: 100%;
+  background-color: cadetblue;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+h1 {
+  color: white;
+}
+
+button {
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid white;
+  background-color: transparent;
+  color: white;
+
+  &:hover {
+    border: 1px solid cadetblue;
+    background-color: white;
+    color: cadetblue;
+  }
+}

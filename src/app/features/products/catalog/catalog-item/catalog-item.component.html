@@ -1,0 +1,17 @@
+<div class="item" *ngIf="product$ | async as product">
+  <button [routerLink]="['/dashboard']">back</button>
+  <button [routerLink]="['../', product.id - 1]">preview</button>
+  <button [routerLink]="['../', product.id + 1]">next</button>
+
+  <img
+    [src]="'https://picsum.photos//200/200?random=' + product.id"
+    alt="random-img"
+  />
+  <div class="item_content">
+    <h2>{{ product.name }}</h2>
+    <app-comments
+      [comments]="product.comments"
+      [productId]="product.id"
+    ></app-comments>
+  </div>
+</div>

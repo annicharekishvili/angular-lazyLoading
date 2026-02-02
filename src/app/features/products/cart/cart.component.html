@@ -1,0 +1,8 @@
+<div style="margin-bottom: 200px; margin-top: 50px">
+  <h2>Cart</h2>
+
+  <div *ngFor="let count of productsInCart">
+    <p>{{ count?.product?.name }} - {{ count?.count }}</p>
+    <button (click)="deleteItem(count.product.id)">delete</button>
+  </div>
+</div>

@@ -1,0 +1,40 @@
+.item {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 300px;
+
+  img {
+    width: 100%;
+  }
+
+  &_content {
+    padding: 10px;
+
+    input {
+      border: 1px solid #ccc;
+      padding: 10px;
+      margin-right: 5px;
+    }
+    button {
+      padding: 10px;
+      border: none;
+      background-color: green;
+      color: white;
+
+      &:hover {
+        background-color: darkgreen;
+        cursor: pointer;
+      }
+    }
+
+    p {
+      font-size: 14px;
+      color: #555;
+      margin-top: 5px;
+    }
+  }
+}
+
+button {
+  padding: 15px;
+}
